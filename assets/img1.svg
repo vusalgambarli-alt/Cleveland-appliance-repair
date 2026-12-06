@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 240">
+<path d="M110 6 L206 34 V118 C206 176 164 214 110 234 C56 214 14 176 14 118 V34 Z" fill="#14233f" stroke="#e0a43a" stroke-width="7"/>
+<path d="M110 20 L192 44 V116 C192 166 157 198 110 217 C63 198 28 166 28 116 V44 Z" fill="#1d3358"/>
+<g fill="#0c1730">
+<rect x="58" y="62" width="14" height="40"/><rect x="74" y="50" width="12" height="52"/>
+<path d="M97 102 V44 L104 30 L111 44 V102 Z"/><rect x="113" y="56" width="16" height="46"/>
+<rect x="131" y="66" width="12" height="36"/><rect x="145" y="58" width="16" height="44"/>
+</g>
+<g fill="#cfd6e2" stroke="#0c1730" stroke-width="2">
+<rect x="50" y="78" width="26" height="40" rx="3"/><line x1="50" y1="92" x2="76" y2="92"/>
+<rect x="82" y="84" width="26" height="34" rx="3"/><circle cx="95" cy="103" r="9" fill="#8ea0bd"/>
+<rect x="114" y="84" width="26" height="34" rx="3"/><rect x="119" y="97" width="16" height="14" fill="#8ea0bd"/>
+<rect x="146" y="84" width="26" height="34" rx="3"/><line x1="146" y1="94" x2="172" y2="94"/>
+</g>
+<path d="M60 70 L150 70" stroke="#cfd6e2" stroke-width="9" stroke-linecap="round"/>
+<circle cx="156" cy="70" r="11" fill="none" stroke="#cfd6e2" stroke-width="7"/>
+<rect x="18" y="126" width="184" height="40" rx="6" fill="#0c1730"/>
+<text x="110" y="156" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="27" fill="#ffffff" letter-spacing="0.5">CLEVELAND</text>
+<text x="110" y="186" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="15" fill="#ffffff">APPLIANCE <tspan fill="#e0a43a">REPAIR</tspan></text>
+<path d="M104 200 l6 -12 l6 12 l-12 -7 h12 z" fill="#e0a43a"/>
+</svg>
