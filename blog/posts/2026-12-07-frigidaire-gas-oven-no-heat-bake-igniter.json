@@ -23,7 +23,9 @@
    "cover": true,
    "caption": "The Frigidaire range from this repair, with the oven door open.",
    "card_alt": "Frigidaire gas range with oven door open",
-   "crm_attachment": "358fa010-9e9f-4540-a757-88fa3472c77a"
+   "crm_attachment": "358fa010-9e9f-4540-a757-88fa3472c77a",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Frigidaire range data plate showing model FCRG305LAFA",
@@ -37,7 +39,9 @@
    ],
    "file": "frigidaire-fcrg305lafa-serial-plate.webp",
    "caption": "Data plate with the model number. Serial number and its barcode blurred.",
-   "crm_attachment": "d7cbb9a1-1af8-4fef-b422-ed83bdb90f1f"
+   "crm_attachment": "d7cbb9a1-1af8-4fef-b422-ed83bdb90f1f",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,

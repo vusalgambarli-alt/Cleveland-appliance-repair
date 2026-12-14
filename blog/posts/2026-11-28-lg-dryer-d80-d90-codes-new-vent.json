@@ -23,7 +23,9 @@
    "cover": true,
    "caption": "The LG dryer from this repair, photographed by our technician.",
    "card_alt": "LG ThinQ electric dryer with a vent restriction code",
-   "crm_attachment": "bbe42afd-ef99-4368-b3ee-a75e6c5aa21c"
+   "crm_attachment": "bbe42afd-ef99-4368-b3ee-a75e6c5aa21c",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "LG dryer label inside the door opening showing model DLEX4000W",
@@ -43,7 +45,9 @@
    ],
    "file": "lg-dlex4000w-model-label.webp",
    "caption": "Model label inside the door opening. Serial number and QR code blurred.",
-   "crm_attachment": "46ab7b1b-ce2d-4836-9caa-66d5fb5c67fb"
+   "crm_attachment": "46ab7b1b-ce2d-4836-9caa-66d5fb5c67fb",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": true,
