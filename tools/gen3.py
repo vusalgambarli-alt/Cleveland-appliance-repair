@@ -79,7 +79,7 @@ for P in POSTS:
     if not P.get('own_cta'):
         out += f'<p>Need help with the same problem? Call us at <a href="tel:{TEL}">{PHONE}</a> or <a href="/#book">book online</a>. ' + ' '.join(links) + '</p>\n'
     body = (f'<section><div class="container" style="max-width:820px">\n'
-            f'<p style="color:var(--gray-700);font-size:14px">Repair date: {_nice(P["repair_date"])} · {e(P["city"])}, OH ({e(P["zip"])}) · {e(P["appliance"])} repair</p>\n'
+            f'<p style="color:var(--gray-700);font-size:14px">Repair date: {_nice(P["repair_date"])} · {(e(P['city']) + ', OH' + (' (' + e(P['zip']) + ')' if P.get('zip') else '') + ' · ') if P.get('city') else ''}{e(P["appliance"])} repair</p>\n'
             f'{out}</div></section>\n'
             f'<section class="alt"><div class="container">\n'
             + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + [("More recent repairs", "/blog/")]) +
