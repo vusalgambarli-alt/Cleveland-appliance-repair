@@ -1,5 +1,5 @@
 exec(open('tools/gen2.py').read())
-# Recent Repairs blog. Every post is one JSON file in blog/posts/ (see tools/BLOG.md for the format).
+# Tips & Guides blog (owners, Dec 15 2026: no job locations — guides only). Every post is one JSON file in blog/posts/ (see tools/BLOG.md for the format).
 # Photos live in blog/img/. A photo that is not there yet (waiting for tools/fetch_blog_photos.py) is left out;
 # a post with no photo at all is not published yet.
 import glob, datetime, re
@@ -40,7 +40,7 @@ def _brand_path(brand):
 
 
 def _loc(P):
-    return f"{P['city']}, OH" if P.get('city') else 'Greater Cleveland'
+    return 'Repair guide'
 
 
 POSTS = []
@@ -89,10 +89,10 @@ for P in POSTS:
     if not P.get('own_cta'):
         out += f'<p>Need help with the same problem? Call us at <a href="tel:{TEL}">{PHONE}</a> or <a href="/#book">book online</a>. ' + ' '.join(links) + '</p>\n'
     body = (f'<section><div class="container" style="max-width:820px">\n'
-            f'<p style="color:var(--gray-700);font-size:14px">Repair date: {_nice(P["repair_date"])} · {(e(P['city']) + ', OH' + (' (' + e(P['zip']) + ')' if P.get('zip') else '') + ' · ') if P.get('city') else ''}{e(P["appliance"])} repair</p>\n'
+            f'<p style="color:var(--gray-700);font-size:14px">Published {_nice(P["repair_date"])} · {e(P["appliance"])} repair tips</p>\n'
             f'{out}</div></section>\n'
             f'<section class="alt"><div class="container">\n'
-            + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + [("More recent repairs", "/blog/")]) +
+            + links_block("Related guides", [tuple(x) for x in P.get('related', [])] + [("More tips & guides", "/blog/")]) +
             '\n</div></section>')
     art = {"@context": "https://schema.org", "@type": "Article", "headline": P['title'], "description": P['desc'],
            "image": [SITE + '/blog/img/' + x['file'] for x in P['photos']],
@@ -103,8 +103,8 @@ for P in POSTS:
         art["about"] = {"@type": "Product", "name": P['product_name']}
         if P.get('brand'):
             art["about"]["brand"] = {"@type": "Brand", "name": P['brand']}
-    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), (f'A real repair from our technicians in {e(P["city"])}, Ohio.' if P.get('city') else 'A real repair from our technicians.'), body,
-                      [H, ('Recent Repairs', '/blog/'), (P['short'], p)], [art], appliance=P['appliance'] if P['appliance'] in APP.values() else None))
+    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), 'Practical appliance repair advice: what causes it and when to call a pro.', body,
+                      [H, ('Tips & Guides', '/blog/'), (P['short'], p)], [art], appliance=P['appliance'] if P['appliance'] in APP.values() else None))
 
 
 def _cover(P):
@@ -114,20 +114,20 @@ def _cover(P):
 cards = ''.join(
     f'<a class="post-card" href="/blog/{P["slug"]}/"><div class="post-thumb"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy"></div>'
     f'<div class="post-body"><div class="post-meta">{_short_date(P["repair_date"])} · {e(_loc(P))} · {e(P["appliance"])}</div>'
-    f'<h3>{e(P["card_title"])}</h3><p>{e(P["card_text"])}</p><span class="post-more">Read the repair →</span></div></a>\n'
+    f'<h3>{e(P["card_title"])}</h3><p>{e(P["card_text"])}</p><span class="post-more">Read more →</span></div></a>\n'
     for P in POSTS)
 hub = f'''<section><div class="container">
-<p style="max-width:720px">Real jobs from our technicians across Greater Cleveland: what broke, why, and how we fixed it. Customer details are kept private.</p>
+<p style="max-width:720px">Practical appliance repair advice: common problems, what causes them and when to call a pro.</p>
 <div class="post-grid">
-{cards or '<p>The first repair stories from our Cleveland technicians are on their way. Meanwhile, see our <a href="/guides/">repair guides</a>.</p>'}</div>
+{cards or '<p>New tips are on their way. Meanwhile, see our <a href="/guides/">repair guides</a>.</p>'}</div>
 </div></section>'''
-paths.append(page('/blog/', 'Recent Appliance Repairs in Cleveland | Cleveland Appliance Repair', 'Real appliance repairs from our technicians across Greater Cleveland: the problem, the cause and the fix.',
-                  'Recent <span class="accent">Repairs</span>', 'Real jobs from our technicians across Greater Cleveland.', hub, [H, ('Recent Repairs', '/blog/')]))
+paths.append(page('/blog/', 'Appliance Repair Tips & Guides | Cleveland Appliance Repair', 'Practical appliance repair advice: common problems, what causes them and when to call a pro.',
+                  'Tips & <span class="accent">Guides</span>', 'Practical appliance repair advice from Cleveland Appliance Repair.', hub, [H, ('Tips & Guides', '/blog/')]))
 
 # home page: the 3 newest posts between the RECENT-POSTS markers
 home_cards = ''.join(f'''      <a href="/blog/{P["slug"]}/" style="display:flex;flex-direction:column;background:#fff;border:1px solid var(--gray-300);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit">
         <div style="aspect-ratio:4/3;overflow:hidden"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"></div>
-        <div style="padding:18px 20px 20px"><div style="font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:8px">{e(_loc(P))} · {e(P["appliance"])}</div><h3 style="font-size:18px;line-height:1.3;margin-bottom:8px">{e(P["card_title"])}</h3><span style="color:var(--primary);font-weight:700;font-size:14px">Read the repair →</span></div>
+        <div style="padding:18px 20px 20px"><div style="font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:8px">{e(_loc(P))} · {e(P["appliance"])}</div><h3 style="font-size:18px;line-height:1.3;margin-bottom:8px">{e(P["card_title"])}</h3><span style="color:var(--primary);font-weight:700;font-size:14px">Read more →</span></div>
       </a>
 ''' for P in POSTS[:3])
 _home = open('index.html', encoding='utf8').read()

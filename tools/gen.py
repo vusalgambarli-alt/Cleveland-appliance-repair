@@ -249,7 +249,7 @@ def page(path, title, desc, h1, lead, body, crumbs, extra_ld=(), appliance=None)
 <div><h5>Areas</h5><ul>{areas}<li><a href="/areas/">All areas</a></li></ul></div>
 <div><h5>Brands</h5><ul>{brands}<li><a href="/brands/">All brands</a></li></ul></div>
 </div>
-<div class="footer-bottom"><a href="/pricing/">Pricing</a> · <a href="/guides/">Repair Guides</a> · <a href="/blog/">Recent Repairs</a> · <a href="/about/">About</a> · <a href="/areas/">Service Areas</a> · <a href="/brands/">Brands</a><br>© 2026 Proliance Appliance Repair LLC. All rights reserved. · Licensed · Insured · Bonded</div>
+<div class="footer-bottom"><a href="/pricing/">Pricing</a> · <a href="/guides/">Repair Guides</a> · <a href="/blog/">Tips &amp; Guides</a> · <a href="/about/">About</a> · <a href="/areas/">Service Areas</a> · <a href="/brands/">Brands</a><br>© 2026 Proliance Appliance Repair LLC. All rights reserved. · Licensed · Insured · Bonded</div>
 </div></footer>
 <div class="mobile-bar"><a href="tel:{TEL}" class="mb-call">📞 Call Now</a><a href="#book" class="mb-book">📅 Book Online</a></div>
 <script src="/assets/booking.js?v={JSV}" defer></script>
