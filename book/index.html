@@ -960,7 +960,7 @@ footer { background: #0f1117; color: var(--gray-300); padding: 60px 0 24px; }
 .legal-modal-content a { color: var(--primary); text-decoration: none; }
 @media (max-width: 768px) {
   .legal-modal-content { padding: 24px; }
-  .legal-modal-content h1 { font-size: 24px; }
+  .legal-modal-content h1, .legal-modal-content .legal-title { font-size: 24px; }
   .legal-modal-content h2 { font-size: 17px; }
 }
 
@@ -1034,7 +1034,7 @@ nav a:hover { color: var(--accent); }
     <div>
       <div class="hero-tag" id="heroCall">📅 Book online now — we'll call you at 8 AM</div>
       <h1>
-        Your Appliance Broke?<br><span class="accent">Book Tonight</span> — We'll Call You at 8 AM</h1>
+        <span class="h1-eyebrow" style="display:block;font-size:.4em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85;margin-bottom:.45em">Appliance Repair in Cleveland, OH</span>Your Appliance Broke?<br><span class="accent">Book Tonight</span> — We'll Call You at 8 AM</h1>
       <p class="lead">All appliance brands in Cleveland &amp; surrounding suburbs</p>
       <ul class="hero-checks">
         <li><span class="diag-icon">✓</span>Licensed &amp; Insured</li>
@@ -1683,7 +1683,7 @@ nav a:hover { color: var(--accent); }
 <div class="legal-modal" id="privacyModal" onclick="if(event.target===this) closeLegal()">
   <div class="legal-modal-content">
     <button class="legal-modal-close" onclick="closeLegal()">×</button>
-    <h1>Privacy Policy</h1>
+    <h2 class="legal-title" style="margin-top:0">Privacy Policy</h2>
     <div class="legal-updated"><strong>Last updated:</strong> August 26, 2026</div>
 
     <h2>1. Introduction</h2>
@@ -1753,7 +1753,7 @@ nav a:hover { color: var(--accent); }
 <div class="legal-modal" id="termsModal" onclick="if(event.target===this) closeLegal()">
   <div class="legal-modal-content">
     <button class="legal-modal-close" onclick="closeLegal()">×</button>
-    <h1>Terms of Service</h1>
+    <h2 class="legal-title" style="margin-top:0">Terms of Service</h2>
     <div class="legal-updated"><strong>Last updated:</strong> August 26, 2026</div>
 
     <h2>1. Agreement to Terms</h2>

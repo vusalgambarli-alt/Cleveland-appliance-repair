@@ -33,6 +33,10 @@ def _brand_path(brand):
     return p if os.path.exists('.' + p + 'index.html') else None
 
 
+def _loc(P):
+    return f"{P['city']}, OH" if P.get('city') else 'Greater Cleveland'
+
+
 POSTS = []
 for f in sorted(glob.glob('blog/posts/*.json')):
     P = json.load(open(f, encoding='utf8'))
@@ -53,7 +57,7 @@ def _figure(x):
 
 for P in POSTS:
     p = f'/blog/{P["slug"]}/'
-    area = _area_path(P['city'])
+    area = _area_path(P['city']) if P.get('city') else None
     svc = APP_PATH.get(P['appliance'])
     brand = _brand_path(P.get('brand'))
     out = ''
@@ -93,7 +97,7 @@ for P in POSTS:
         art["about"] = {"@type": "Product", "name": P['product_name']}
         if P.get('brand'):
             art["about"]["brand"] = {"@type": "Brand", "name": P['brand']}
-    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), f'A real repair from our technicians in {e(P["city"])}, Ohio.', body,
+    paths.append(page(p, P['seo_title'], P['desc'], e(P['title']), f'A real repair from our technicians in {e(P["city"]) + ", Ohio" if P.get("city") else "Greater Cleveland"}.', body,
                       [H, ('Recent Repairs', '/blog/'), (P['short'], p)], [art], appliance=P['appliance'] if P['appliance'] in APP.values() else None))
 
 
@@ -103,7 +107,7 @@ def _cover(P):
 
 cards = ''.join(
     f'<a class="post-card" href="/blog/{P["slug"]}/"><div class="post-thumb"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy"></div>'
-    f'<div class="post-body"><div class="post-meta">{_short_date(P["repair_date"])} · {e(P["city"])}, OH · {e(P["appliance"])}</div>'
+    f'<div class="post-body"><div class="post-meta">{_short_date(P["repair_date"])} · {e(_loc(P))} · {e(P["appliance"])}</div>'
     f'<h3>{e(P["card_title"])}</h3><p>{e(P["card_text"])}</p><span class="post-more">Read the repair →</span></div></a>\n'
     for P in POSTS)
 hub = f'''<section><div class="container">
@@ -117,7 +121,7 @@ paths.append(page('/blog/', 'Recent Appliance Repairs in Cleveland | Cleveland A
 # home page: the 3 newest posts between the RECENT-POSTS markers
 home_cards = ''.join(f'''      <a href="/blog/{P["slug"]}/" style="display:flex;flex-direction:column;background:#fff;border:1px solid var(--gray-300);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit">
         <div style="aspect-ratio:4/3;overflow:hidden"><img src="/blog/img/{_cover(P)["file"]}" alt="{e(_cover(P).get("card_alt", _cover(P)["alt"]))}" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"></div>
-        <div style="padding:18px 20px 20px"><div style="font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:8px">{e(P["city"])}, OH · {e(P["appliance"])}</div><h3 style="font-size:18px;line-height:1.3;margin-bottom:8px">{e(P["card_title"])}</h3><span style="color:var(--primary);font-weight:700;font-size:14px">Read the repair →</span></div>
+        <div style="padding:18px 20px 20px"><div style="font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:.04em;font-weight:600;margin-bottom:8px">{e(_loc(P))} · {e(P["appliance"])}</div><h3 style="font-size:18px;line-height:1.3;margin-bottom:8px">{e(P["card_title"])}</h3><span style="color:var(--primary);font-weight:700;font-size:14px">Read the repair →</span></div>
       </a>
 ''' for P in POSTS[:3])
 _home = open('index.html', encoding='utf8').read()
