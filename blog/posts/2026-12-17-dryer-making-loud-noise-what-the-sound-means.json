@@ -1,0 +1,90 @@
+{
+ "ref": "e8b33073d7e08236f93c98b05e5e8b1e64682b976cd9c8526d814873a24809f9",
+ "zip": "",
+ "city": "",
+ "desc": "Thumping, squealing, grinding or scraping: each dryer noise points to a different worn part. Here is how to tell them apart and when to stop using the dryer.",
+ "kind": "guide",
+ "slug": "dryer-making-loud-noise-what-the-sound-means",
+ "brand": "Whirlpool",
+ "model": "WED5010LW1",
+ "short": "Loud dryer noises",
+ "title": "Dryer Making a Loud Noise? What Each Sound Usually Means",
+ "photos": [
+  {
+   "alt": "White Whirlpool electric dryer with a black control panel and the door open",
+   "blur": [
+    [
+     0.85,
+     0,
+     1,
+     0.07
+    ]
+   ],
+   "file": "whirlpool-electric-dryer-loud-noise.webp",
+   "cover": true,
+   "caption": "A Whirlpool electric dryer brought in for a loud-noise complaint. Rollers, idler pulley and belt wear out together on this design.",
+   "card_alt": "White Whirlpool electric dryer",
+   "crm_attachment": "48466c6e-c10f-4a70-9e47-ec1fd2309b26"
+  },
+  {
+   "alt": "Whirlpool dryer label inside the door opening showing model WED5010LW1",
+   "blur": [
+    [
+     0.44,
+     0.33,
+     0.515,
+     0.44
+    ],
+    [
+     0.45,
+     0.43,
+     0.59,
+     0.63
+    ]
+   ],
+   "file": "whirlpool-wed5010lw1-door-label.webp",
+   "caption": "The model label inside the door opening. With the model number a technician can bring the right roller and pulley kit. Serial number blurred.",
+   "crm_attachment": "538596fa-1765-44b3-a2bb-6de9b467d53a"
+  }
+ ],
+ "own_cta": false,
+ "related": [
+  [
+   "Dryer not heating",
+   "/guides/dryer-not-heating/"
+  ],
+  [
+   "LG dryer D80 error",
+   "/guides/lg-dryer-d80-error/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "Don't ignore a new noise",
+   "html": "<p>Dryers hum and tumble, but a sound that is new, louder every week or changes pitch is wear you can hear. Most noisy-dryer repairs are simple parts — caught early, before a belt snaps or a drum starts scraping the cabinet.</p>{photo:0}"
+  },
+  {
+   "h": "Match the sound to the part",
+   "html": "<ul><li><strong>Rhythmic thumping or rumbling</strong> — worn drum support rollers. They develop flat spots and the drum bumps over them every turn.</li><li><strong>High-pitched squeal</strong> — the idler pulley bearing or the drum glides/bearing. Often worse when the dryer is cold.</li><li><strong>Grinding or metal-on-metal scraping</strong> — a seized roller, a failed rear bearing or worn drum glides. Stop using the dryer: the drum can be damaged.</li><li><strong>Slapping or ticking</strong> — a frayed belt, or something caught between the drum and the cabinet (coins, a bra wire).</li><li><strong>Rattling that changes with the load</strong> — usually items in pockets or a loose fin inside the drum, not a failed part.</li></ul>"
+  },
+  {
+   "h": "Quick checks you can do",
+   "html": "<ul><li>Run the dryer empty. If the noise is gone, it was the load (shoes, zippers, items in pockets).</li><li>Turn the drum slowly by hand with the door open. A rough or catching spot points to rollers or a glide.</li><li>Look inside the drum for a loose baffle (fin) or a coin stuck in the gap at the front.</li></ul><p>Anything beyond that means opening the cabinet — unplug the dryer first, and on a gas dryer shut off the gas.</p>"
+  },
+  {
+   "h": "Why the parts are replaced together",
+   "html": "<p>On many top brands the rollers, idler pulley and belt carry the drum together and wear at the same rate. Replacing only the noisiest part often means the next one starts squealing a few months later. A kit with all three, plus a cleaning of lint around the motor, is usually the better value.</p>{photo:1}"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>A noisy dryer is one of the most worthwhile repairs: the motor, controls and heater are usually fine, and wear parts cost far less than a new machine. It is mainly worth comparing with replacement if the drum itself is cracked or the motor is also failing.</p>"
+  }
+ ],
+ "appliance": "Dryer",
+ "card_text": "Squeal, thump or grind — the sound usually tells you which part is worn before anyone opens the cabinet.",
+ "published": "2026-12-17",
+ "seo_title": "Loud Dryer Noise: Thumping, Squealing, Grinding Explained",
+ "card_title": "What Your Dryer Is Telling You",
+ "repair_date": "2026-12-17",
+ "product_name": "Whirlpool WED5010LW1 electric dryer"
+}
