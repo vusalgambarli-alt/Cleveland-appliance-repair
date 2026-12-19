@@ -1,0 +1,65 @@
+{
+ "ref": "b3396d210ae86e6e907a23e010e42d8ffa3dcdf7316074575a3194f794bfcd67",
+ "zip": "",
+ "city": "",
+ "desc": "A faint gas smell that comes and goes near the range is never something to wait out. Here is what to do right away, what usually causes it and why the rear connections get checked first.",
+ "kind": "guide",
+ "slug": "gas-stove-smells-like-gas-sometimes-what-to-do",
+ "brand": "GE",
+ "model": "",
+ "short": "Occasional gas smell",
+ "title": "Gas Stove Smells Like Gas Now and Then? What to Do and What It Usually Is",
+ "photos": [
+  {
+   "alt": "Stainless GE gas range with five burners and a center griddle, pulled for inspection",
+   "blur": [
+    [
+     0.22,
+     0.68,
+     0.37,
+     0.75
+    ]
+   ],
+   "file": "ge-gas-range-gas-smell-inspection.webp",
+   "cover": true,
+   "caption": "A GE gas range checked for an occasional gas smell. The leak was found at the gas connections behind the range, not at the burners.",
+   "card_alt": "Stainless gas range with a center griddle",
+   "crm_attachment": "744c5026-8180-4c73-bead-f6cef0f22bcf"
+  }
+ ],
+ "own_cta": false,
+ "related": [],
+ "sections": [
+  {
+   "h": "An odor that disappears is still a warning",
+   "html": "<p>Many people notice a whiff of gas near the stove, open a window, and by the time anyone looks the smell is gone. It is tempting to blame a burner that was left on for a second. But an odor that keeps returning usually means a small leak that only shows itself at certain times: when the range is pushed against the wall, when the oven heats the area behind it, or when the house is closed up and air is still.</p>{photo:0}"
+  },
+  {
+   "h": "If you smell gas right now",
+   "html": "<ul><li><strong>Strong smell:</strong> leave the house, leave doors open behind you and call the gas utility or 911 from outside. Do not flip light switches, unplug anything or use a lighter.</li><li><strong>Faint smell:</strong> turn every burner knob and the oven off, open windows and shut the appliance gas valve behind the range if you can reach it safely. Then call the gas utility; most will check for free.</li><li>Don't try to find the leak with a flame. Ever.</li></ul>"
+  },
+  {
+   "h": "Where small leaks usually hide",
+   "html": "<p>On the range in the photo, the burners and knobs were fine. The leak came from the <strong>rear gas connections</strong> — the fittings where the household supply meets the range. That is a common spot because:</p><ul><li>The flexible connector gets bent and kinked every time the range is pulled out for cleaning.</li><li>Fittings loosen slightly as the range moves or the floor settles.</li><li>Old connectors, especially uncoated brass ones, can crack over the years.</li><li>Thread sealant on a fitting can dry out if it was not the right type for gas.</li></ul><p>Other possible sources are a worn burner valve behind a knob, a loose connection at the oven regulator, or a burner that does not light right away and lets gas out for a few seconds before it catches.</p>"
+  },
+  {
+   "h": "What the repair involves",
+   "html": "<p>For a leak at the back of the range, the technician shuts off gas, pulls the range out and inspects every fitting from the wall valve to the regulator. Damaged or questionable pieces are replaced — often a new flexible connector — and fittings are re-sealed with gas-rated sealant. The last step is a leak test on every joint (a bubble solution or an electronic detector) with the gas back on, before the range goes back into service.</p>"
+  },
+  {
+   "h": "Small checks you can do safely",
+   "html": "<ul><li>Notice <strong>when</strong> the smell appears: only when the oven is on, only after the range was moved, or at random. That detail saves time.</li><li>Look at each burner when you light it. A yellow, lazy flame or a delayed light is worth mentioning.</li><li>Make sure the knobs fully return to Off and are not cracked.</li><li>Check that the range is not pushed so hard against the wall that the connector is crushed.</li></ul><p>Leave the fittings themselves alone unless you are qualified to work on gas lines.</p>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>A leak at the connections is not a reason to replace the range — the stove itself is usually perfectly sound, and the fix is parts that cost little compared to a new appliance. Replacement only enters the conversation if a burner valve block or the main regulator is failing on an old model where parts are hard to find. Either way, nobody should cook on it until a leak test passes.</p>"
+  }
+ ],
+ "appliance": "Range",
+ "card_text": "An on-and-off gas odor near the stove often traces back to the connections behind it, not the burners. Here is how to handle it safely.",
+ "published": "2026-12-21",
+ "seo_title": "Gas Stove Smells Like Gas Sometimes | Safe Steps and Causes",
+ "card_title": "A Gas Smell That Comes and Goes",
+ "repair_date": "2026-12-21",
+ "product_name": "GE gas range"
+}
