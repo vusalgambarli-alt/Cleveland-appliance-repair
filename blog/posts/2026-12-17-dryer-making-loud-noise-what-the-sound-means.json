@@ -24,7 +24,9 @@
    "cover": true,
    "caption": "A Whirlpool electric dryer brought in for a loud-noise complaint. Rollers, idler pulley and belt wear out together on this design.",
    "card_alt": "White Whirlpool electric dryer",
-   "crm_attachment": "48466c6e-c10f-4a70-9e47-ec1fd2309b26"
+   "crm_attachment": "48466c6e-c10f-4a70-9e47-ec1fd2309b26",
+   "width": 960,
+   "height": 1280
   },
   {
    "alt": "Whirlpool dryer label inside the door opening showing model WED5010LW1",
@@ -44,7 +46,9 @@
    ],
    "file": "whirlpool-wed5010lw1-door-label.webp",
    "caption": "The model label inside the door opening. With the model number a technician can bring the right roller and pulley kit. Serial number blurred.",
-   "crm_attachment": "538596fa-1765-44b3-a2bb-6de9b467d53a"
+   "crm_attachment": "538596fa-1765-44b3-a2bb-6de9b467d53a",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": false,
