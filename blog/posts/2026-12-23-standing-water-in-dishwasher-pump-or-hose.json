@@ -1,0 +1,72 @@
+{
+ "ref": "bb477a4d0fc553c153c81459e9785e9e8c2d1b17c2a1022940226b68d2b314e4",
+ "zip": "",
+ "city": "",
+ "desc": "A puddle left in the dishwasher after the cycle can be a dirty filter or a failed drain pump. Here is how to tell the difference, what you can clear yourself and when it is time for parts.",
+ "kind": "guide",
+ "slug": "standing-water-in-dishwasher-pump-or-hose",
+ "brand": "GE",
+ "model": "GDT630PYM4FS",
+ "short": "Water left in the tub",
+ "title": "Standing Water in the Bottom of the Dishwasher: Pump, Hose or Just a Clog?",
+ "photos": [
+  {
+   "alt": "Stainless GE built-in dishwasher under a gray countertop between white cabinets",
+   "blur": [
+    [
+     0.22,
+     0.47,
+     0.39,
+     0.57
+    ],
+    [
+     0.84,
+     0.24,
+     1,
+     0.32
+    ]
+   ],
+   "file": "ge-gdt630pym4fs-dishwasher-standing-water.webp",
+   "cover": true,
+   "caption": "A GE dishwasher inspected for standing water. The diagnosis pointed to the drain pump and drain hose.",
+   "card_alt": "Stainless GE dishwasher under a countertop",
+   "crm_attachment": "b7548a12-df36-44fe-b859-354a5614f509"
+  }
+ ],
+ "own_cta": false,
+ "related": [
+  [
+   "Dishwasher not draining",
+   "/guides/dishwasher-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "A little water is normal — an inch is not",
+   "html": "<p>Most dishwashers keep a small amount of water in the sump below the filter to keep seals moist. What is not normal is a visible pool across the floor of the tub, dirty water that smells, or dishes that come out with a film because they sat in rinse water. That means the machine is not pushing water out at the end of the cycle.</p>{photo:0}"
+  },
+  {
+   "h": "Start with the free fixes",
+   "html": "<ul><li><strong>Clean the filter.</strong> Twist out the cylindrical filter at the bottom of the tub and rinse it under the tap. A clogged filter is the most common reason for standing water.</li><li><strong>Check the sink side.</strong> If the dishwasher drains through a garbage disposal, run the disposal first. A new disposal that still has its knockout plug in place blocks the dishwasher completely.</li><li><strong>Look for kinks.</strong> If you can see the drain hose under the sink, make sure it is not pinched behind the cabinet or flattened by stored items.</li><li><strong>Run a short drain.</strong> Start the cycle and cancel it; most models pump out on cancel. Listen for the hum of the pump.</li></ul>"
+  },
+  {
+   "h": "When the pump or hose is the problem",
+   "html": "<p>If the filter is clean and the sink drain is clear but water still sits there, the drain system itself is suspect. On the GE in the photo, the technician found the drain pump and drain hose both needed replacement. Typical signs:</p><ul><li>You hear a hum or buzz at drain time but no water moves — a jammed or failed pump motor.</li><li>You hear nothing at all at the end of the cycle — the pump is not getting power or has burned out.</li><li>The hose is cracked, collapsed inside or packed with old food and grease, so even a good pump cannot move water through it.</li></ul><p>Pump and hose are often replaced together: if debris jammed the pump, the hose usually carries the same buildup.</p>"
+  },
+  {
+   "h": "What not to do",
+   "html": "<ul><li>Don't pour drain cleaner into the dishwasher. It can damage seals and plastics and makes any later service hazardous.</li><li>Don't keep running cycles on standing water; a straining pump can overheat.</li><li>Don't pull the dishwasher out without shutting off water and power first.</li></ul>"
+  },
+  {
+   "h": "Repair or replace?",
+   "html": "<p>This is a fair question with a drain problem, because the repair is real work and a basic replacement dishwasher is not expensive. On this job the customer was given both options after the diagnosis — a pump and hose repair, or installation of a new dishwasher — with the visit charge credited toward either one. If the dishwasher is fairly new and cleans well otherwise, the repair is usually the better value. If it is older, rusting at the racks or has other complaints, putting the money toward a new unit can make more sense. A good technician will lay out both before any work starts.</p>"
+  }
+ ],
+ "appliance": "Dishwasher",
+ "card_text": "Water sitting in the tub after a cycle starts with the filter and the sink drain — and ends with the pump and hose if those are clear.",
+ "published": "2026-12-23",
+ "seo_title": "Standing Water in Dishwasher | Clog, Drain Pump or Hose?",
+ "card_title": "A Puddle That Won't Leave",
+ "repair_date": "2026-12-23",
+ "product_name": "GE GDT630PYM4FS dishwasher"
+}
