@@ -24,7 +24,9 @@
    "cover": true,
    "caption": "An Amana top-loader that buzzed but would not drain. The diagnosis pointed to a weak motor capacitor.",
    "card_alt": "White Amana top-load washer",
-   "crm_attachment": "d2840f42-d471-494b-9d26-0a704fbd5ffc"
+   "crm_attachment": "d2840f42-d471-494b-9d26-0a704fbd5ffc",
+   "width": 960,
+   "height": 1280
   }
  ],
  "own_cta": false,
