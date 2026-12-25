@@ -1,0 +1,70 @@
+{
+ "ref": "1d3e24aee3074e1c15d8e5aa8457a68b1ced31f46f9ff80241707d700d9ae0fc",
+ "zip": "",
+ "city": "",
+ "desc": "A washer that hums or buzzes at drain time while the water stays put may have a motor that cannot start. Here is how a weak capacitor causes that, what to check first and what to leave alone.",
+ "kind": "guide",
+ "slug": "top-load-washer-buzzes-but-wont-drain-motor-capacitor",
+ "brand": "Amana",
+ "model": "",
+ "short": "Buzzing, no drain",
+ "title": "Top-Load Washer Buzzes but Won't Drain: Why a Small Capacitor Can Be the Culprit",
+ "photos": [
+  {
+   "alt": "White Amana top-load washer with two dials on the console, standing on a concrete floor",
+   "blur": [
+    [
+     0.3,
+     0.47,
+     0.48,
+     0.59
+    ]
+   ],
+   "file": "amana-top-load-washer-buzzing-not-draining.webp",
+   "cover": true,
+   "caption": "An Amana top-loader that buzzed but would not drain. The diagnosis pointed to a weak motor capacitor.",
+   "card_alt": "White Amana top-load washer",
+   "crm_attachment": "d2840f42-d471-494b-9d26-0a704fbd5ffc"
+  }
+ ],
+ "own_cta": false,
+ "related": [
+  [
+   "Washer not draining",
+   "/guides/washer-not-draining/"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "The sound is the clue",
+   "html": "<p>When a washer will not drain, most people think of a clogged hose first. But listen at the moment it should start pumping out. A steady <strong>buzz or hum with no movement</strong> tells you something different from silence: power is reaching the motor, but the motor is not turning. On the Amana in the photo, that was exactly the complaint — a buzzing sound and a tub full of water.</p>{photo:0}"
+  },
+  {
+   "h": "What a motor capacitor does",
+   "html": "<p>Many direct-drive and older belt-drive top-loaders use a motor that needs a boost to start spinning, especially under the weight of a tub full of water. The <strong>capacitor</strong> gives that boost. When it weakens with age or heat, the motor gets power but not enough push, so it sits and hums. The pump, which is driven by the same motor on many of these machines, never turns, and the water stays.</p><p>A weak capacitor can also show up as a washer that agitates slowly, struggles to start a spin, or works fine on small loads and stalls on big ones.</p>"
+  },
+  {
+   "h": "Rule these out first",
+   "html": "<ul><li><strong>Something stuck in the pump.</strong> A sock or coin can jam the pump and cause the same hum. If the washer drains when nearly empty but not when full, a jam is likely.</li><li><strong>The drain hose.</strong> Make sure it is not kinked behind the machine or pushed too far into the standpipe.</li><li><strong>The lid switch.</strong> If the washer does nothing at all — no hum — the lid switch or timer is a more likely suspect than the capacitor.</li><li><strong>An overloaded tub.</strong> Remove half the wet clothes and try a drain and spin again.</li></ul>"
+  },
+  {
+   "h": "Why this one is for a technician",
+   "html": "<p>A capacitor stores an electrical charge even after the washer is unplugged. Touching its terminals can give a painful shock. Testing it properly means discharging it safely and measuring it against its rated value, then checking the wiring and connectors around it for heat damage or corrosion before fitting a new one with the correct rating. After the swap, the motor should start cleanly through wash, drain and spin.</p>"
+  },
+  {
+   "h": "Draining the tub in the meantime",
+   "html": "<ul><li>Unplug the washer before you do anything.</li><li>Bail most of the water out with a bucket, then lower the drain hose into a floor drain or bucket to let gravity take the rest.</li><li>Wring out and remove the clothes so they don't sour.</li></ul>"
+  },
+  {
+   "h": "Is it worth fixing?",
+   "html": "<p>Usually yes. A capacitor is one of the least expensive parts in a washer, and these simple top-loaders are known for long service lives. If the motor itself has burned out or the transmission is also failing, that changes the math — but a hum at drain time on an otherwise healthy machine is very often a small, affordable repair.</p>"
+  }
+ ],
+ "appliance": "Washer",
+ "card_text": "A buzz with no movement often means the motor is getting power but cannot get going — and a weak start capacitor is a common reason.",
+ "published": "2026-12-25",
+ "seo_title": "Washer Buzzes, Won't Drain | Motor Capacitor Explained",
+ "card_title": "It Hums, but the Water Stays",
+ "repair_date": "2026-12-25",
+ "product_name": "Amana top-load washer"
+}
